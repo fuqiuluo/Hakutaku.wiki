@@ -10,8 +10,8 @@
 <details>
   <summary>简体中文</summary>
 
-  - [获取某个进程的PID](https://github.com/fuqiuluo/Hakutaku/wiki/zh_get_pid)
-  - 项目2
-  - 项目3
+  - [获取PID](https://github.com/fuqiuluo/Hakutaku/wiki/zh_get_pid)
+  - [读取内存](https://github.com/fuqiuluo/Hakutaku/wiki/zh_read_memory)
+  - [扫描内存](https://github.com/fuqiuluo/Hakutaku/wiki/zh_scan_memory)
 
 </details>
