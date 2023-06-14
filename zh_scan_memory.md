@@ -8,6 +8,8 @@
 #include "process.h"
 #include "searcher.h"
 
+using namespace hak;
+
 auto process = std::make_shared<hak::process>(pid);
 process->set_memory_mode(memory_mode::SYSCALL);
 auto searcher = hak::memory_searcher(process);
