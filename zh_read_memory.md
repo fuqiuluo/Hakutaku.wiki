@@ -13,6 +13,8 @@
 #include "process.h"
 #include "reader.h"
 
+using namespace hak;
+
 pid_t pid = 123456;
 auto process = std::make_shared<hak::process>(pid);
 process->set_memory_mode(memory_mode::SYSCALL); // set mode
@@ -25,6 +27,8 @@ auto reader = hak::memory_reader(process);
 
 ```c++
 #include "process.h"
+
+using namespace hak;
 
 pid_t pid = 123456;
 auto process = std::make_shared<hak::process>(pid);
