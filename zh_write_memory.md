@@ -11,6 +11,8 @@
 #include "proc.h"
 #include "writer.h"
 
+using namespace hak;
+
 std::string packageName = "bin.mt.plus";
 try {
     auto pid = hak::find_process(packageName);
@@ -31,6 +33,8 @@ try {
 ```c++
 #include "process.h"
 #include "proc.h"
+
+using namespace hak;
 
 std::string packageName = "bin.mt.plus";
 try {
