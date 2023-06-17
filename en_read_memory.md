@@ -1,6 +1,6 @@
 # Preface
 
-Reading memory is a normal and necessary operation, otherwise this project is meaningless. This project provides three ways to read/write memory, including directly operating the/proc/pid/mem file after package selection and injection, and using syscall.
+Reading memory is a normal and necessary operation, otherwise this project is meaningless. This project provides three ways to read/write memory, including 1, directly operating after injection. 2, operating the **/proc/pid/mem** file. 3, using syscall.
 
 # Plan
 
