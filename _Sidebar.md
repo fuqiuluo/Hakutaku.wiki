@@ -1,9 +1,12 @@
 <details>
   <summary>English</summary>
 
-  - 项目1
-  - 项目2
-  - 项目3
+  - [GetPid](https://github.com/fuqiuluo/Hakutaku/wiki/en_get_pid)
+  - [ReadMemory](https://github.com/fuqiuluo/Hakutaku/wiki/en_read_memory)
+  - [WriteMemory](https://github.com/fuqiuluo/Hakutaku/wiki/en_write_memory)
+  - [ScanMemory](https://github.com/fuqiuluo/Hakutaku/wiki/en_scan_memory)
+  - [GetMaps](https://github.com/fuqiuluo/Hakutaku/wiki/en_get_maps)
+  - [GetPageEntry](https://github.com/fuqiuluo/Hakutaku/wiki/en_get_entry)
 
 </details>
 
