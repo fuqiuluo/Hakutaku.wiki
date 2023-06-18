@@ -29,4 +29,4 @@ for (auto &pid: hak::get_pid_list()) {
     std::cout << "pid: " << pid << "\n";
 }
 ```
-
+已自动过滤不存活的进程。
