@@ -17,3 +17,16 @@ std::cout << "pid = " << pid << "\n";
 
 这段代码将获取包名为 **bin.mt.plus** 的pid。
 
+***
+
+### 获取所有Pid
+
+```c++
+#include <iostream>
+#include "proc.h"
+
+for (auto &pid: hak::get_pid_list()) {
+    std::cout << "pid: " << pid << "\n";
+}
+```
+
