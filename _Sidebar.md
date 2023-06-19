@@ -14,6 +14,7 @@
   <summary>简体中文</summary>
 
   - [获取PID](https://github.com/fuqiuluo/Hakutaku/wiki/zh_get_pid)
+  - [获取进程对象](https://github.com/fuqiuluo/Hakutaku/wiki/zh_get_process_object)
   - [读取内存](https://github.com/fuqiuluo/Hakutaku/wiki/zh_read_memory)
   - [写入内存](https://github.com/fuqiuluo/Hakutaku/wiki/zh_write_memory)
   - [扫描内存](https://github.com/fuqiuluo/Hakutaku/wiki/zh_scan_memory)
