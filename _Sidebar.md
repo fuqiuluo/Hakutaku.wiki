@@ -2,6 +2,7 @@
   <summary>English</summary>
 
   - [GetPid](https://github.com/fuqiuluo/Hakutaku/wiki/en_get_pid)
+  - [GetProcObj](https://github.com/fuqiuluo/Hakutaku/wiki/en_get_process_object)
   - [ReadMemory](https://github.com/fuqiuluo/Hakutaku/wiki/en_read_memory)
   - [WriteMemory](https://github.com/fuqiuluo/Hakutaku/wiki/en_write_memory)
   - [ScanMemory](https://github.com/fuqiuluo/Hakutaku/wiki/en_scan_memory)
